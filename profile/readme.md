@@ -3,21 +3,11 @@
   <h1>SpallOS</h1>
   <p><strong>A clean, sharp, and grounded custom Linux build.</strong></p>
 
-  <p>
-    <a href="#system-overview">
-      <img src="https://shields.io" alt="Base" />
-    </a>
-    <a href="#system-overview">
-      <img src="https://shields.io" alt="Desktop" />
-    </a>
-    <a href="#roadmap">
-      <img src="https://shields.io" alt="Status" />
-    </a>
-    <a href="LICENSE">
-      <img src="https://shields.io" alt="License" />
-    </a>
-  </p>
-</div>
+[![Base](https://shields.io)](#system-overview)
+[![Desktop](https://shields.io)](#system-overview)
+[![Status](https://shields.io)](#roadmap)
+[![License](https://shields.io)](LICENSE)
+
 ---
 
 ## About
