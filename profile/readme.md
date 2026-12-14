@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="SpallOS Logo" width="220" />
+  <img src="assets/Spallos.png" alt="SpallOS Logo" width="220" />
   <h1>SpallOS</h1>
   <p><strong>A clean, sharp, and grounded custom Linux build.</strong></p>
 
