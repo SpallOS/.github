@@ -6,7 +6,7 @@
 [![Base](https://img.shields.io/badge/Base-8f887e)](#system-overview)
 [![Desktop](https://img.shields.io/badge/Desktop-ff9d00)](#system-overview)
 [![Roadmap](https://img.shields.io/badge/Roadmap-f00c32)](#roadmap)
-[![License](https://img.shields.io/badge/License-19e80e)](LICENSE)
+[![License](https://img.shields.io/badge/License-19e80e)](https://github.com/SpallOS/.github/blob/main/LICENSE)
 
 ---
 
