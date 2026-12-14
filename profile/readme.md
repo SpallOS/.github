@@ -5,7 +5,7 @@
 
 [![Base](https://shields.io)](#system-overview)
 [![Desktop](https://shields.io)](#system-overview)
-[![Roadmap](https://img.shields.io/badge/roadmap)](#roadmap)
+[![Roadmap](https://img.shields.io/badge/Roadmap-f00c32)](#roadmap)
 [![License](https://shields.io)](LICENSE)
 
 ---
