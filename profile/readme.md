@@ -4,13 +4,20 @@
   <p><strong>A clean, sharp, and grounded custom Linux build.</strong></p>
 
   <p>
-    <img src="https://shields.io" alt="Base" />
-    <img src="https://shields.io" alt="Desktop" />
-    <img src="https://shields.io" alt="Status" />
-    <img src="https://shields.io" alt="License" />
+    <a href="#system-overview">
+      <img src="https://shields.io" alt="Base" />
+    </a>
+    <a href="#system-overview">
+      <img src="https://shields.io" alt="Desktop" />
+    </a>
+    <a href="#roadmap">
+      <img src="https://shields.io" alt="Status" />
+    </a>
+    <a href="LICENSE">
+      <img src="https://shields.io" alt="License" />
+    </a>
   </p>
 </div>
-
 ---
 
 ## About
